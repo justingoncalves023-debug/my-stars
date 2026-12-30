@@ -7,12 +7,18 @@
 
 - [awesome](#awesome)
 - [awesome-list](#awesome-list)
+- [css](#css)
 - [github](#github)
 - [github-api](#github-api)
+- [hacktoberfest](#hacktoberfest)
+- [html](#html)
+- [java](#java)
+- [javascript](#javascript)
 - [markdown](#markdown)
 - [neovim](#neovim)
 - [open-source](#open-source)
 - [others](#others)
+- [python](#python)
 
 ## awesome 
 
@@ -22,6 +28,10 @@
 
 - [rockerBOO/awesome-neovim](https://github.com/rockerBOO/awesome-neovim) - Collections of awesome neovim plugins.
 
+## css 
+
+- [BlackIQ/Hello-World](https://github.com/BlackIQ/Hello-World) - Hello World in different languages !
+
 ## github 
 
 - [rzashakeri/beautify-github-profile](https://github.com/rzashakeri/beautify-github-profile) - This repository will assist you in creating a more beautiful and appealing github profile, and you will have access to a comprehensive range of tools and tutorials for beautifying your github profile.
@@ -29,6 +39,22 @@
 ## github-api 
 
 - [rzashakeri/beautify-github-profile](https://github.com/rzashakeri/beautify-github-profile) - This repository will assist you in creating a more beautiful and appealing github profile, and you will have access to a comprehensive range of tools and tutorials for beautifying your github profile.
+
+## hacktoberfest 
+
+- [BlackIQ/Hello-World](https://github.com/BlackIQ/Hello-World) - Hello World in different languages !
+
+## html 
+
+- [BlackIQ/Hello-World](https://github.com/BlackIQ/Hello-World) - Hello World in different languages !
+
+## java 
+
+- [BlackIQ/Hello-World](https://github.com/BlackIQ/Hello-World) - Hello World in different languages !
+
+## javascript 
+
+- [BlackIQ/Hello-World](https://github.com/BlackIQ/Hello-World) - Hello World in different languages !
 
 ## markdown 
 
@@ -44,7 +70,13 @@
 
 ## others 
 
+- [Hnato/Squawk](https://github.com/Hnato/Squawk) - Squawk is a dynamic browser-based game inspired by the classic gameplay known from Slither.io, where you control a snake-parrot and compete with other players to grow as large as possible. The goal of
+- [github/dependabot-action](https://github.com/github/dependabot-action) - Runs Dependabot Updates via GitHub Actions.
 - [rishichitnis007/awesome-github-profile-actions](https://github.com/rishichitnis007/awesome-github-profile-actions) - 😎 A curated list of Awesome github profile actions
+
+## python 
+
+- [BlackIQ/Hello-World](https://github.com/BlackIQ/Hello-World) - Hello World in different languages !
 
 
 ## License
