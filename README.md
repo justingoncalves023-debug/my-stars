@@ -7,7 +7,9 @@
 
 - [JavaScript](#javascript)
 - [Others](#others)
+- [Python](#python)
 - [Shell](#shell)
+- [TypeScript](#typescript)
 
 ## JavaScript 
 
@@ -18,9 +20,18 @@
 - [rzashakeri/beautify-github-profile](https://github.com/rzashakeri/beautify-github-profile) - This repository will assist you in creating a more beautiful and appealing github profile, and you will have access to a comprehensive range of tools and tutorials for beautifying your github profile.
 - [rishichitnis007/awesome-github-profile-actions](https://github.com/rishichitnis007/awesome-github-profile-actions) - 😎 A curated list of Awesome github profile actions
 
+## Python 
+
+- [BlackIQ/Hello-World](https://github.com/BlackIQ/Hello-World) - Hello World in different languages !
+
 ## Shell 
 
 - [rockerBOO/awesome-neovim](https://github.com/rockerBOO/awesome-neovim) - Collections of awesome neovim plugins.
+
+## TypeScript 
+
+- [Hnato/Squawk](https://github.com/Hnato/Squawk) - Squawk is a dynamic browser-based game inspired by the classic gameplay known from Slither.io, where you control a snake-parrot and compete with other players to grow as large as possible. The goal of
+- [github/dependabot-action](https://github.com/github/dependabot-action) - Runs Dependabot Updates via GitHub Actions.
 
 
 ## License
